@@ -49,3 +49,5 @@ mount -t 9p -o trans=virtio,version=9p2000.L FM /mnt
 
 ### iso 파일 및 크로스 컴파일
 aarch64-linux-gnu-gcc svc_change_ttbr.c -o ./svc/test
+폴더 하나 생성 후에 
+dd if=./test of=./svc/test.iso
